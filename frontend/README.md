@@ -1,10 +1,10 @@
-# Mood Jar — Toples Kenangan Lagu
+# Toples Kenangan Lagu
 
 Aplikasi web untuk menyimpan lagu berdasarkan **suasana hati dan momen** saat mendengarnya, bukan berdasarkan genre. Setiap lagu tampil sebagai kartu kaset dengan warna sesuai mood-nya.
 
 Proyek ini adalah lanjutan **proyek Week 10** (Express + Prisma + Neon). Backend, skema Prisma, dan database Neon dipakai kembali. Yang baru di Week 14 adalah **antarmuka React** dengan **Tailwind CSS** di folder `frontend/`.
 
-**Nama:** [nama lengkap]
+**Nama:** Revalinda Bunga Nayla Laksono
 **NRP:** 5027251011
 **Mata kuliah:** Pemrograman Web
 
@@ -73,8 +73,8 @@ Aplikasi terdiri dari dua bagian yang dijalankan bersamaan di dua terminal: **ba
 ### 1. Kloning repositori
 
 ```bash
-git clone [URL repositori]
-cd [nama folder repositori]
+git clone https://github.com/rbvnga/5027251011-Week-14-Pemrograman-Web.git
+cd 5027251011-Week-14-Pemrograman-Web
 ```
 
 ### 2. Backend (terminal pertama, dari root proyek)
