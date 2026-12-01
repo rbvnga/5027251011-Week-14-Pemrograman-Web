@@ -178,23 +178,23 @@ Skenario yang dijalankan untuk memastikan data tersimpan di Neon:
 
 **Halaman utama (daftar lagu dari API)**
 
-![Halaman utama](screenshots/halaman-utama.png)
+![alt text](halaman-utama.png)
 
 **Form ubah data**
 
-![Form ubah lagu](screenshots/form-edit.png)
+![alt text](form-ubah-data.png)
 
 **Data tetap ada setelah halaman dimuat ulang**
 
-![Setelah refresh](screenshots/sesudah-refresh.png)
+![alt text](after-form-ubah-data.png)
 
 **Pesan error saat backend mati**
 
-![Pesan error](screenshots/pesan-error.png)
+![alt text](server-mati.png)
 
 **Tampilan ponsel**
 
-![Tampilan ponsel](screenshots/tampilan-ponsel.png)
+![alt text](tampilan-hp.png)
 
 ## Catatan
 
